@@ -28,7 +28,7 @@ The simulated environment contains a router, switch, multiple PCs, and a Kali Li
 
 ## Network Topology
 
-text
+```text
                     Cisco Router
                          |
                          |
